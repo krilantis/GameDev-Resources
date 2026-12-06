@@ -134,6 +134,7 @@ Code
 * :o2: [ENGi](https://github.com/ajhager/engi) - A multi-platform 2D game library for Go. 
 * :o2: [Ejecta](http://impactjs.com/ejecta) - A Fast, Open Source JavaScript, Canvas & Audio Implementation for iOS. 
 * :o2: [EnchantJS](https://github.com/wise9/enchant.js) - A simple JavaScript framework for creating games and apps (old).
+* :o2: [GameCraft Studio](https://github.com/krilantis/gamecraft-studio) - Zero-build Node.js v22 studio for making HTML5 games and procedural voxel worlds.
 * :heavy_dollar_sign: [GameMaker](https://www.yoyogames.com/) - Very good 2D game engine
 * :heavy_dollar_sign: [GameSalad](https://gamesalad.com/) - Game Creation Engine for Mac and Windows.
 * :o2: [Gideros](http://giderosmobile.com/) - Mobile Cross-Platform framework using Lua programming language. 
